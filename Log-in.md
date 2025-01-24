@@ -1,4 +1,4 @@
-### **How to Log in to HackerRank in Code Epiphany**  
+# **How to Log in to HackerRank**  
 There are two login methods for HackerRank: **via Cookie** and **via Browser**.
 
 ---
@@ -63,4 +63,7 @@ Here’s a refined version of your **Login via Browser** instructions for clarit
 - For Cookie Login, ensure the Cookie header is copied in its entirety without extra spaces or formatting errors. Note that some browsers, like Firefox DevTools, may truncate long cookie values with '...'. Be sure to expand and copy the full value.  
 - For **Browser Login**, ensure your credentials are entered correctly during the login process.
 
-This refined version organizes the instructions clearly and integrates the "Login via Browser" section for completeness.
+# **How to Log in to LeetCode**  
+
+# **How to Log in to 力扣(LeetCode Chinese)**
+  
