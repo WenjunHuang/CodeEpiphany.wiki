@@ -63,7 +63,7 @@ Here’s a refined version of your **Login via Browser** instructions for clarit
 - For Cookie Login, ensure the Cookie header is copied in its entirety without extra spaces or formatting errors. Note that some browsers, like Firefox DevTools, may truncate long cookie values with '...'. Be sure to expand and copy the full value.  
 - For **Browser Login**, ensure your credentials are entered correctly during the login process.
 
-# **How to Log in to LeetCode**{#leetcode} 
+# **How to Log in to LeetCode** {#leetcode} 
 
-# **How to Log in to 力扣(LeetCode Chinese)**{#leetcodecn}
+# **How to Log in to 力扣(LeetCode Chinese)** {#leetcodecn}
   
