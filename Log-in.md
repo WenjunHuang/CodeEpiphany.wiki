@@ -1,4 +1,4 @@
-# **How to Log in to HackerRank**  
+# [How to Log in to HackerRank](#hackerrank)
 There are two login methods for HackerRank: **via Cookie** and **via Browser**.
 
 ---
