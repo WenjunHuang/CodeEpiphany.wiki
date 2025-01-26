@@ -13,11 +13,6 @@ LeetCode offers insights into its execution environment and supported languages.
 ---
 
 ## **力扣 (LeetCode Chinese)**  
-力扣 (LeetCode Chinese) provides a localized version of the execution environment documentation for users in China:  
-[[力扣 Execution Environment](https://leetcode.cn/faq/)](https://leetcode.cn/faq/)
-
-# 编程语言版本及环境信息
-
 | 语言       | 版本信息                                                                                                                                                                                                                                                                                                                                                   |
 |------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **C++**    | 版本：`clang 19` 采用最新 C++ 23 标准，并使用 GCC 14 提供的 `libstdc++`。<br>编译时，将会采用 `-O2` 级优化，并提供 `-gline-tables-only` 参数。[AddressSanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer) 也被开启来检测 `out-of-bounds` 和 `use-after-free` 错误。<br>为了使用方便，大部分标准库的头文件已经被自动导入。                                                                 |
