@@ -80,7 +80,7 @@ There are two login methods for LeetCode: **via Cookie** and **via Browser**.
 1. Open your browser’s developer tools:  
    - On most browsers, press `F12` or right-click the page and select **Inspect**.  
 2. Go to the **Network** tab.  
-3. Select any network request from the list and locate the **Cookie** header in the request details.  
+3. Search for any network request using the 'graphql' keyword in the list, and locate the Cookie header in the request details.
 4. Copy the entire value of the **Cookie** header.  
 
 ![Copy Cookie Header](https://cdn.jsdelivr.net/gh/WenjunHuang/CodeEpiphanyFiles@0.1/leetcode_login_cookie.png)
@@ -139,7 +139,7 @@ There are two login methods for 力扣: **via Cookie** and **via Browser**.
 1. Open your browser’s developer tools:  
    - On most browsers, press `F12` or right-click the page and select **Inspect**.  
 2. Go to the **Network** tab.  
-3. Select any network request from the list and locate the **Cookie** header in the request details.  
+3. Search for any network request using the 'graphql' keyword in the list, and locate the Cookie header in the request details.
 4. Copy the entire value of the **Cookie** header.  
 
 ![Copy Cookie Header](https://cdn.jsdelivr.net/gh/WenjunHuang/CodeEpiphanyFiles@0.1/leetcodecn_login_cookie.png)
