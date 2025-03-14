@@ -84,7 +84,6 @@ add_single_file_targets(PREFIX "atcoder" DIR ${CMAKE_CURRENT_LIST_DIR})
 因为LeetCode/LeetCodeCN的代码都是一个片段，所以必须进行配置才能在本地执行，可以参考以下模板（设置到Code Epiphany的文件模板中）：
 ```cpp
 \#include <bits/stdc++.h>
-\#include "utils.h"
 using namespace std;
 
 $challenge.code
