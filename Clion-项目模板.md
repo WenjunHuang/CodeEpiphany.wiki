@@ -1,3 +1,5 @@
+## 项目结构
+
 当使用Clion进行C++或C语言进行刷题时，可以使用以下CMake把每个文件设定为独立的可执行目标，具体方式如下：
 1. 将项目的主CMakeLists.txt文件内容设置为如下
 
@@ -77,3 +79,17 @@ add_single_file_targets(PREFIX "atcoder" DIR ${CMAKE_CURRENT_LIST_DIR})
 ```
 
 3. 每次添加了新问题文件时，在Clion上执行'Reload CMake Project'，那么在'Run/Debug Configuration'列表上即可看到新目标，点击即可运行
+
+## LeetCode/LeetCodeCN的设置
+因为LeetCode/LeetCodeCN的代码都是一个片段，所以必须进行配置才能在本地执行，可以参考以下模板（设置到Code Epiphany的文件模板中）：
+```cpp
+\#include <bits/stdc++.h>
+\#include "utils.h"
+using namespace std;
+
+$challenge.code
+
+int main() {
+
+}
+```
