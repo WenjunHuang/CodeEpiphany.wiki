@@ -9,9 +9,6 @@ project(AlgorithmAndDataStructure)
 enable_testing()
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_C_STANDARD 17)
-if (APPLE)
-    list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_LIST_DIR}/cmake")
-endif ()
 
 # if msvc then set encoding to utf8
 if (MSVC)
