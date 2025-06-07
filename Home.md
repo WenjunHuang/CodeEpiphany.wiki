@@ -1,1 +1,1 @@
-Welcome to the CodeEpiphany wiki!
+Welcome to the LeetCode Epiphany wiki!
